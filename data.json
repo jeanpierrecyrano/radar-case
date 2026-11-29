@@ -1,6 +1,51 @@
 {
-    "last_update": "28/11/2026 14:03",
+    "last_update": "29/11/2026 14:05",
     "houses": [
+        {
+            "title": "Trilocale in via Gerole, Centro, Palazzo Pignano",
+            "price": "129.000 €",
+            "prezzo_numerico": 129000,
+            "location": "Palazzo Pignano",
+            "description": "Appartamento trilocale di 100 m² con 3 locali e 1 bagno, situato in zona Centro a Palazzo Pignano.",
+            "link": "https://clicks.immobiliare.it/f/a/WtlmQJh5BxbX1a2cvZxCag~~/AAAHahA~/x6S7fgVukHuIabR0LleBi2Qn4DUDAesWOCszNMnmPecM1vjPtZq6LgocYAEmNPSVx05hiKvfW_thms3RKOj6q41KejvOeUL46JbXAgMy2MjkOW6Lw_6xgLbEUDzjAQ6i4OiD4gOlldmgsGLNWVh1_Fs1gA18WUV6JtzuPN1d1X69ZMoLAhY5GZKqC6aUY6BKv_ijcP-TvAAKIWq93Tq-QE5zIjy7aoGj-RjWAHalvJ0~",
+            "image_url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80",
+            "commento_ai": "L'immobile si presenta con un prezzo e una metratura ideali per il cliente, ed è situato in una zona geograficamente comoda rispetto alle aree di lavoro (Trescore Cremasco) e familiari (Sabbioni, Crema). Tuttavia, la tipologia (trilocale/appartamento) non corrisponde alla preferenza del cliente per una villetta indipendente o bifamiliare. Mancano inoltre informazioni cruciali su spazi esterni (balcone/giardino) e box auto, che sono requisiti importanti per il cliente.",
+            "valutazione_prezzo": 9,
+            "valutazione_match": 4,
+            "consiglio_ribasso": "Il prezzo è già competitivo e molto vicino al budget ideale del cliente. Tuttavia, data la discrepanza nella tipologia di immobile e la mancanza di dettagli su box auto e spazi esterni, un piccolo margine di negoziazione potrebbe essere cercato per questi aspetti mancanti, qualora il cliente fosse disposto a considerare un appartamento come alternativa alla villetta.",
+            "is_ai_render": true,
+            "data_inserimento": "2026-11-29"
+        },
+        {
+            "title": "Appartamento all'asta in Via Giovanni Pascoli, Crespiatica",
+            "price": "Da € 54.750",
+            "prezzo_numerico": 54750,
+            "location": "Crespiatica",
+            "description": "Appartamento all'asta situato in Via Giovanni Pascoli a Crespiatica Centro. L'immobile offre una superficie di 80 m² con 3 locali e 2 bagni.",
+            "link": "https://clicks.immobiliare.it/f/a/_YKuY9K8DwxrYpVWnN8IfA~~/AAAHahA~/Y5HHuke2kIBll6YaWAkjtzTuHeWRlvH7ELpRTqVIKTvJs28DGkT_QKxUJ07wSo-jNC27HokeO90lfr9OGlq4GlkY4smXUaczHJ-LfoVq3cuatZAU0adXf7Nt2o4MbcWGfjBY9Cdkp08xlAitJZQuzA~~",
+            "image_url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80",
+            "commento_ai": "Questo annuncio presenta un appartamento all'asta a Crespiatica, con un prezzo di partenza estremamente competitivo, ben al di sotto del budget massimo e ideale del cliente. La posizione a Crespiatica è molto vantaggiosa per la vicinanza sia a Trescore Cremasco (lavoro) che a Sabbioni/Crema (famiglia), rispettando ampiamente i tempi di percorrenza massimi. Tuttavia, la tipologia 'appartamento' si discosta nettamente dalla preferenza per una 'villetta indipendente o bifamiliare', e la metratura di 80 m² è leggermente inferiore al minimo richiesto (90 m²). Non sono fornite informazioni su spazi esterni (balcone/giardinetto) o sulla presenza di un box auto, entrambi richiesti dal cliente. Inoltre, l'acquisto tramite asta implica una procedura e delle dinamiche di valutazione diverse rispetto a una compravendita tradizionale, con potenziali costi e complessità aggiuntive.",
+            "valutazione_prezzo": 9,
+            "valutazione_match": 4,
+            "consiglio_ribasso": "Trattandosi di un immobile all'asta, non è applicabile il concetto di 'ribasso' nel senso tradizionale. Il consiglio è di informarsi tempestivamente sulla data dell'asta, sul prezzo base e sui rilanci minimi, oltre a esaminare attentamente la perizia tecnica dell'immobile per valutare eventuali costi di ristrutturazione e le spese accessorie legate alla procedura d'asta. È fondamentale procedere con una due diligence approfondita prima di considerare la partecipazione.",
+            "is_ai_render": true,
+            "data_inserimento": "2026-11-29"
+        },
+        {
+            "title": "Villetta bifamiliare in Circonvallazione Porta Nuova, 14, Caravaggio",
+            "price": "105.000 €",
+            "prezzo_numerico": 105000,
+            "location": "Caravaggio",
+            "description": "Villetta bifamiliare di 250 m² con 5 camere da letto, situata nel cuore di Caravaggio, a breve distanza dal centro e dai principali servizi.",
+            "link": "https://www.idealista.it/immobile/31719354/",
+            "image_url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80",
+            "commento_ai": "Questo è l'unico immobile che si avvicina alla tipologia preferita ('Villetta bifamiliare'). Il prezzo è estremamente competitivo (105.000 €) e si allinea perfettamente al budget massimo e addirittura supera il budget ideale. La posizione a Caravaggio è vantaggiosa, presumibilmente entro i 30 minuti di auto dalle zone di lavoro (Trescore Cremasco) e famiglia (Sabbioni, Crema), e il quartiere è descritto come 'ben servito'.\n\nIl punto critico principale è la metratura: 250 m² sono molto al di sopra della tua richiesta di 90-105 m². Questa dimensione elevata potrebbe comportare costi di gestione e manutenzione significativamente più alti e potrebbe non essere ideale se cerchi una soluzione più contenuta. Inoltre, non vengono menzionati il box auto (richiesto) né dettagli specifici sugli spazi esterni (balcone richiesto, giardinetto preferibile); essendo 'nel cuore di Caravaggio', gli spazi esterni potrebbero essere limitati. Il prezzo molto basso per una metratura così elevata suggerisce che l'immobile potrebbe richiedere importanti lavori di ristrutturazione.",
+            "valutazione_prezzo": 9,
+            "valutazione_match": 6,
+            "consiglio_ribasso": "Il prezzo per metratura (420 €/m²) è già eccezionalmente basso. Un ribasso significativo potrebbe essere difficile, a meno che non emergano difetti strutturali o la necessità di ingenti lavori di ristrutturazione non specificati nell'annuncio. In tal caso, si potrebbe negoziare in base ai costi stimati per la ristrutturazione.",
+            "is_ai_render": true,
+            "data_inserimento": "2026-11-29"
+        },
         {
             "title": "Appartamento all'asta a Crespiatica Centro",
             "price": "Da € 54.740",
